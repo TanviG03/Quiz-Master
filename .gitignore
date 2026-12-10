@@ -1,0 +1,13 @@
+# Sensitive configuration
+config/db.php
+
+# Database backup
+quiz_management_system.sql
+
+# Temporary files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
